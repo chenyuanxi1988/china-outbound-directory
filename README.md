@@ -1,2 +1,38 @@
-# china-outbound-directory
-中国企业出海官方服务网站导航｜59 curated official resources for Chinese companies going global
+# 中国企业出海官方服务导航 / China Outbound Official Resources
+
+按出海任务梳理的中国官方与公共服务网站入口，共 **59 条**，分 8 类，核验日期 **2026-12-23**。
+
+本目录为 [yuanxi.net](https://yuanxi.net/) 的 Outbound 子栏目同源数据源，亦可独立作为静态站点通过 GitHub Pages 访问。
+
+## 内容
+
+- `index.html`：单文件离线可运行的静态导航页（搜索、分类、出海阶段、核验状态筛选）
+- `data/sites.json`：结构化数据（英文键，便于二次开发）
+- `data/sites.csv`：同源表格数据（UTF-8 BOM，Excel 可直接打开）
+
+## 字段说明
+
+| 字段 | 含义 |
+|---|---|
+| `id` | 编号 |
+| `name` / `url` / `org` | 名称、官方网址、主管或主办单位 |
+| `desc` | 一句话说明 |
+| `category` | 8 类任务化分类 |
+| `stages` | 出海阶段标签（`;` 分隔） |
+| `audience` | 适用对象 |
+| `access` | 访问门槛 |
+| `status` | 核验状态：`可直接访问` / `需登录/动态页` / `待核验` |
+| `checked` | 核验日期 |
+| `note` | 合并的备用入口或访问提示 |
+
+## 数据来源与整理口径
+
+以商务部「国家层面海外综合服务平台」官方收录清单为基础，结合各部委、地方商务主管部门及中国香港特区政府公开信息逐站核验整理；剔除政策文献，合并同源入口。数据核验截至 2026-12-23。
+
+## 免责声明
+
+本目录为第三方整理的导航资源，非官方站点，不构成法律意见。政策、机构名称与网址可能变更，请以各主管机关官方发布为准。
+
+---
+
+Maintained by [Yuanxi Chen (Alex)](https://yuanxi.net/).
